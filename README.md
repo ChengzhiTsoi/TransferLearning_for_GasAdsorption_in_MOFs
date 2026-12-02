@@ -1,0 +1,18 @@
+# Transfer Learning for Gas Adsorption in MOFs
+
+This project compares direct learning, single-source transfer learning, and multi-source transfer learning for predicting gas adsorption uptake in metal-organic frameworks (MOFs). The three methods are evaluated with both standard and reduced target training sets to assess whether transfer learning helps when fewer MOFs are available for target training.
+
+## Repository structure
+
+| Method | Standard target training set | Reduced target training set |
+| --- | --- | --- |
+| Direct learning | `Direct Learning` | `Direct Learning_reduce train set in target task` |
+| Single-source transfer learning | `Single-Source Transfer Learning` | `Single-Source Transfer Learning_reduce train set in target task` |
+| Multi-source transfer learning | `Multi-Source Transfer Learning` | `Multi-Source Transfer Learning_reduce train set in target task` |
+
+Direct learning trains a neural network from scratch using target data.
+Single-source and multi-source transfer learning pretrain the model using one or multiple source adsorption tasks, respectively, before fine-tuning it on the target task.
+
+## Data and scripts
+
+`AllData.xlsx` contains MOF structural descriptors and gas adsorption uptake data. The repository includes scripts for generating and submitting HTCondor jobs and extracting model performance metrics.
