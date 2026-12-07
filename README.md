@@ -13,7 +13,7 @@ This project compares direct learning, single-source transfer learning, and mult
 Direct learning trains a neural network from scratch using target data.
 Single-source and multi-source transfer learning pretrain the model using one or multiple source adsorption tasks, respectively, before fine-tuning it on the target task.
 
-In this repository also contains code on how sources tasks were selected for final analysis of Single-source and multi-source transfer learning.
+In this repository also contains code on how source tasks were selected for final analysis of Single-source and multi-source transfer learning.
 The Jupyter Notebook containing the code can be found in the  `Source Selection Strategy folder`.
 
 ## Data and scripts
