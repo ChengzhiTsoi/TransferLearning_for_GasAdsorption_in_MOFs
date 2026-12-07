@@ -18,5 +18,5 @@ The Jupyter Notebook containing the code can be found in the  `Source Selection 
 
 ## Data and scripts
 
-`AllData.xlsx` contains MOF structural descriptors and gas adsorption uptake data. The repository includes scripts for generating and submitting HTCondor jobs and extracting model performance metrics.
-`TL_result.xlsx` contains the results for the full combinatorial list of single-source transfer learning models that were constructed using `AllData.xlsx` file. `TL_result.xlsx` was used for source selection and can be found in the `Source Selection Strategy` folder.
+1. `AllData.xlsx` contains MOF structural descriptors and gas adsorption uptake data. The repository includes scripts for generating and submitting HTCondor jobs and extracting model performance metrics.
+2.  `TL_result.xlsx` contains the results for the full combinatorial list of single-source transfer learning models that were constructed using `AllData.xlsx` file. `TL_result.xlsx` was used for source selection and can be found in the `Source Selection Strategy` folder.
